@@ -1,0 +1,396 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		57463F462ED68CE200F1A6F6 /* sleep_demo.json in Resources */ = {isa = PBXBuildFile; fileRef = 57463F412ED68CE200F1A6F6 /* sleep_demo.json */; };
+		57463F472ED68CE200F1A6F6 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 57463F402ED68CE200F1A6F6 /* README.md */; };
+		57463F482ED68CE200F1A6F6 /* SleepSentinelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57463F422ED68CE200F1A6F6 /* SleepSentinelApp.swift */; };
+		57463F492ED68CE200F1A6F6 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57463F442ED68CE200F1A6F6 /* Views.swift */; };
+		57463F4A2ED68CE200F1A6F6 /* SleepVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57463F432ED68CE200F1A6F6 /* SleepVM.swift */; };
+		57463F4B2ED68CE200F1A6F6 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57463F3F2ED68CE200F1A6F6 /* DemoData.swift */; };
+		577F473B2ED9359500085396 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F473A2ED9358700085396 /* DashboardView.swift */; };
+		577F473D2ED935BF00085396 /* ChartsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F473C2ED935B800085396 /* ChartsView.swift */; };
+		577F473F2ED935E300085396 /* RecommendationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F473E2ED935D500085396 /* RecommendationsView.swift */; };
+		577F47412ED9360900085396 /* DataPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F47402ED935F500085396 /* DataPolicyView.swift */; };
+		577F47432ED9383000085396 /* ConsistencyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577F47422ED9381C00085396 /* ConsistencyView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		57463F2E2ED68C2E00F1A6F6 /* SleepSentinel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SleepSentinel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57463F3F2ED68CE200F1A6F6 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		57463F402ED68CE200F1A6F6 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		57463F412ED68CE200F1A6F6 /* sleep_demo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sleep_demo.json; sourceTree = "<group>"; };
+		57463F422ED68CE200F1A6F6 /* SleepSentinelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepSentinelApp.swift; sourceTree = "<group>"; };
+		57463F432ED68CE200F1A6F6 /* SleepVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepVM.swift; sourceTree = "<group>"; };
+		57463F442ED68CE200F1A6F6 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		577F47372ED917BE00085396 /* SleepSentinel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SleepSentinel.entitlements; sourceTree = "<group>"; };
+		577F473A2ED9358700085396 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		577F473C2ED935B800085396 /* ChartsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartsView.swift; sourceTree = "<group>"; };
+		577F473E2ED935D500085396 /* RecommendationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationsView.swift; sourceTree = "<group>"; };
+		577F47402ED935F500085396 /* DataPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataPolicyView.swift; sourceTree = "<group>"; };
+		577F47422ED9381C00085396 /* ConsistencyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsistencyView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		57463F2B2ED68C2E00F1A6F6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		57463F252ED68C2E00F1A6F6 = {
+			isa = PBXGroup;
+			children = (
+				577F47372ED917BE00085396 /* SleepSentinel.entitlements */,
+				57463F452ED68CE200F1A6F6 /* SleepSentinel_StudentStarter */,
+				57463F2F2ED68C2E00F1A6F6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		57463F2F2ED68C2E00F1A6F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				57463F2E2ED68C2E00F1A6F6 /* SleepSentinel.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		57463F452ED68CE200F1A6F6 /* SleepSentinel_StudentStarter */ = {
+			isa = PBXGroup;
+			children = (
+				57463F3F2ED68CE200F1A6F6 /* DemoData.swift */,
+				57463F402ED68CE200F1A6F6 /* README.md */,
+				57463F412ED68CE200F1A6F6 /* sleep_demo.json */,
+				57463F422ED68CE200F1A6F6 /* SleepSentinelApp.swift */,
+				57463F432ED68CE200F1A6F6 /* SleepVM.swift */,
+				577F47422ED9381C00085396 /* ConsistencyView.swift */,
+				57463F442ED68CE200F1A6F6 /* Views.swift */,
+				577F473A2ED9358700085396 /* DashboardView.swift */,
+				577F473C2ED935B800085396 /* ChartsView.swift */,
+				577F473E2ED935D500085396 /* RecommendationsView.swift */,
+				577F47402ED935F500085396 /* DataPolicyView.swift */,
+			);
+			path = SleepSentinel_StudentStarter;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57463F2D2ED68C2E00F1A6F6 /* SleepSentinel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57463F392ED68C3000F1A6F6 /* Build configuration list for PBXNativeTarget "SleepSentinel" */;
+			buildPhases = (
+				57463F2A2ED68C2E00F1A6F6 /* Sources */,
+				57463F2B2ED68C2E00F1A6F6 /* Frameworks */,
+				57463F2C2ED68C2E00F1A6F6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SleepSentinel;
+			packageProductDependencies = (
+			);
+			productName = SleepSentinel;
+			productReference = 57463F2E2ED68C2E00F1A6F6 /* SleepSentinel.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57463F262ED68C2E00F1A6F6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					57463F2D2ED68C2E00F1A6F6 = {
+						CreatedOnToolsVersion = 26.1.1;
+						LastSwiftMigration = 2610;
+					};
+				};
+			};
+			buildConfigurationList = 57463F292ED68C2E00F1A6F6 /* Build configuration list for PBXProject "SleepSentinel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 57463F252ED68C2E00F1A6F6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57463F2F2ED68C2E00F1A6F6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57463F2D2ED68C2E00F1A6F6 /* SleepSentinel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57463F2C2ED68C2E00F1A6F6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57463F462ED68CE200F1A6F6 /* sleep_demo.json in Resources */,
+				57463F472ED68CE200F1A6F6 /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57463F2A2ED68C2E00F1A6F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				577F47412ED9360900085396 /* DataPolicyView.swift in Sources */,
+				577F47432ED9383000085396 /* ConsistencyView.swift in Sources */,
+				577F473D2ED935BF00085396 /* ChartsView.swift in Sources */,
+				57463F482ED68CE200F1A6F6 /* SleepSentinelApp.swift in Sources */,
+				577F473B2ED9359500085396 /* DashboardView.swift in Sources */,
+				57463F492ED68CE200F1A6F6 /* Views.swift in Sources */,
+				57463F4A2ED68CE200F1A6F6 /* SleepVM.swift in Sources */,
+				57463F4B2ED68CE200F1A6F6 /* DemoData.swift in Sources */,
+				577F473F2ED935E300085396 /* RecommendationsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		57463F372ED68C3000F1A6F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		57463F382ED68C3000F1A6F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		57463F3A2ED68C3000F1A6F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = SleepSentinel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.SleepSentinel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		57463F3B2ED68C3000F1A6F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = SleepSentinel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Sleep sentinel needs access to sleep records to show reports.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.SleepSentinel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57463F292ED68C2E00F1A6F6 /* Build configuration list for PBXProject "SleepSentinel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57463F372ED68C3000F1A6F6 /* Debug */,
+				57463F382ED68C3000F1A6F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57463F392ED68C3000F1A6F6 /* Build configuration list for PBXNativeTarget "SleepSentinel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57463F3A2ED68C3000F1A6F6 /* Debug */,
+				57463F3B2ED68C3000F1A6F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 57463F262ED68C2E00F1A6F6 /* Project object */;
+}
